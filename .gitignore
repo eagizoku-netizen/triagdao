@@ -1,0 +1,12 @@
+# Foundry build artifacts
+cache/
+out/
+
+# Agent runtime
+agent_live.log
+agent/.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "lib/reactive-lib": {
+    "tag": {
+      "name": "v0.2.0",
+      "rev": "d664678a7d86204c9391af4cedfd5ae0b0b904e4"
+    }
+  },
+  "lib/reactive-lib-omni": {
+    "rev": "3ade0dcf1d27e67e5783ef807e73a1b9e0c0cce8"
+  },
+  "lib/reactive-test-lib": {
+    "rev": "2ff9b2a68ca9956306ec943c10d1c757c1dd1956"
+  }
+}

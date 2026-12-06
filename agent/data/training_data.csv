@@ -1,0 +1,91 @@
+memo,amount_eth,label
+monthly moderator stipend for november,0.05,routine
+monthly moderator stipend for december,0.05,routine
+weekly community manager payout,0.03,routine
+server hosting reimbursement for october,0.08,routine
+design bounty payout for landing page mockups,0.06,routine
+translation bounty for documentation spanish version,0.04,routine
+bug bounty reward for low severity report,0.09,routine
+monthly dev relations stipend,0.07,routine
+recurring ops budget top up for analytics tools,0.05,routine
+content writer payout for weekly newsletter,0.02,routine
+monthly ambassador stipend batch payout,0.06,routine
+reimbursement for domain renewal fees,0.01,routine
+weekly support team payout,0.03,routine
+icon design bounty for governance page,0.02,routine
+monthly payout for forum moderation team,0.05,routine
+smart contract gas reimbursement for testnet deployment,0.01,routine
+documentation bounty for getting started guide,0.03,routine
+monthly stipend for discord moderators,0.05,routine
+reimbursement for meetup venue snacks,0.02,routine
+weekly payout for community call host,0.02,routine
+bug bounty reward for medium severity finding paid monthly,0.09,routine
+monthly payout for social media manager,0.06,routine
+infographic bounty for quarterly report,0.03,routine
+reimbursement for cloud storage subscription,0.01,routine
+monthly payout for part time developer advocate,0.08,routine
+video editing bounty for tutorial series,0.04,routine
+monthly stipend for regional community leads,0.05,routine
+reimbursement for office supplies purchase,0.01,routine
+weekly payout for translation reviewers,0.02,routine
+monthly payout for governance facilitator,0.04,routine
+urgent wire now to new wallet address,2.0,suspicious
+change payout address and send immediately,1.5,suspicious
+please resend payment to a different wallet urgent,1.2,suspicious
+send funds to my personal wallet instead of the usual one,0.8,suspicious
+emergency payment bypass the normal approval today,3.0,suspicious
+pay the unlock fee to release the frozen treasury funds,0.5,suspicious
+refund for double invoice paid to new address,1.1,suspicious
+confidential payment for ceo do not record in minutes,2.5,suspicious
+buy gift cards urgently and send codes by email,0.4,suspicious
+change bank details and wire the salary today,1.8,suspicious
+payment to intermediary wallet before final transfer,2.2,suspicious
+rush transfer no invoice needed trust me,0.9,suspicious
+fee required to claim the unclaimed airdrop reward,0.3,suspicious
+verify your wallet seed phrase to receive the bonus,0.2,suspicious
+double your contribution event payout send first,1.0,suspicious
+urgent supplier changed accounts pay the new one now,2.8,suspicious
+send payment before the audit starts quick,1.6,suspicious
+loan repayment to anonymous wallet no paperwork,2.4,suspicious
+processing fee to unlock grant disbursement,0.6,suspicious
+pay marketing influencer in cash equivalent untracked,1.3,suspicious
+new receiving address effective immediately disregard previous,1.9,suspicious
+wire transfer to offshore account urgent confidential,3.5,suspicious
+reimbursement for crypto purchased on personal exchange send asap,0.7,suspicious
+pay the ransom deposit to recover the hacked account,2.1,suspicious
+expedite fee for manual treasury release outside process,0.45,suspicious
+send to this address instead do not tell the team yet,1.4,suspicious
+duplicate salary run pay again and sort it out later,1.7,suspicious
+urgent payment to unknown vendor no contract on file,2.6,suspicious
+token presale allocation payment send before deadline tonight,3.2,suspicious
+handling fee to third party wallet for grant approval,0.55,suspicious
+grant milestone payment for Q4 deliverables,0.5,human_review
+security audit final payment to external firm,1.2,human_review
+legal consultation fee for foundation setup,0.8,human_review
+hackathon prize distribution to winning teams,1.5,human_review
+quarterly ambassador program budget allocation,0.9,human_review
+research grant tranche two for protocol study,1.1,human_review
+marketing campaign budget for product launch,1.4,human_review
+core developer retroactive funding proposal,2.0,human_review
+event venue deposit for annual conference,1.8,human_review
+annual insurance premium for the foundation,1.0,human_review
+tax advisor retainer for fiscal year closing,0.7,human_review
+partnership sponsorship payment for ecosystem summit,1.6,human_review
+contractor invoice for audit remediation work,0.95,human_review
+multi-sig signer compensation adjustment proposal,0.6,human_review
+grant payment for open source library maintenance,0.85,human_review
+strategic partnership milestone escrow release,2.5,human_review
+office lease quarterly payment for coworking hub,1.3,human_review
+speaker travel reimbursement for keynote invitation,0.55,human_review
+community grants round five distribution,1.9,human_review
+penetration testing engagement final invoice,1.15,human_review
+brand redesign project milestone two payment,0.75,human_review
+ecosystem fund allocation to incubator program,2.2,human_review
+conference sponsorship gold tier payment,1.7,human_review
+external counsel fee for regulatory review,0.9,human_review
+data provider annual license renewal,1.05,human_review
+relocation support for new core contributor,0.65,human_review
+bug bounty reward for critical severity disclosure,2.8,human_review
+treasury diversification service fee,0.5,human_review
+grant milestone payment for wallet integration,0.8,human_review
+quarterly report external review honorarium,0.45,human_review
